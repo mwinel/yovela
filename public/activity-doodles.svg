@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" fill="none">
+  <g stroke="#123f36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Football -->
+    <g transform="translate(90 100) rotate(-14) scale(.85)">
+      <circle r="34"/>
+      <path d="m0-13 13 9-5 15H-8l-5-15ZM0-13v-21M13-4l19-7M8 11l12 17M-8 11l-12 17M-13-4l-19-7"/>
+    </g>
+    <!-- Music notes -->
+    <g transform="translate(345 70) rotate(12) scale(.85)">
+      <path d="M0 49V4l39-9v45M0 16l39-9"/>
+      <ellipse cx="-8" cy="50" rx="9" ry="7"/>
+      <ellipse cx="31" cy="41" rx="9" ry="7"/>
+      <path d="m53 9 6-5M53 23h8"/>
+    </g>
+    <!-- Racquet -->
+    <g transform="translate(605 195) rotate(28) scale(.85)">
+      <ellipse cy="-14" rx="23" ry="31"/>
+      <path d="M-15-35v42M-5-43v59M5-43v59M15-35v42M-22-25h44M-23-13h46M-19-1h38M-9 15l5 17v28h8V32l5-17M-4 47h8M-4 54h8"/>
+    </g>
+    <!-- Art palette and brush -->
+    <g transform="translate(155 440) rotate(-18) scale(.85)">
+      <path d="M-33-8C-35-38 8-46 28-26 45-10 28 1 17-1 3-3 8 9 14 14 25 28-5 39-23 20-31 12-34 2-33-8Z"/>
+      <circle cx="-18" cy="-14" r="4"/>
+      <circle cx="-3" cy="-25" r="4"/>
+      <circle cx="14" cy="-21" r="4"/>
+      <circle cx="-19" cy="4" r="4"/>
+      <path d="m29 36 25-50 7 4-25 50ZM54-14c-2-10 5-14 10-19 0 10 7 18-3 23"/>
+    </g>
+    <!-- Trophy -->
+    <g transform="translate(390 340) rotate(9) scale(.85)">
+      <path d="M-23-28h46v18C23 8 11 17 0 17S-23 8-23-10ZM-23-21h-13v9c0 13 8 19 20 19M23-21h13v9c0 13-8 19-20 19M0 17v18M-15 44v-9h30v9ZM-21 44h42"/>
+      <path d="m0-18 4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1Z"/>
+    </g>
+    <!-- Drum and sticks -->
+    <g transform="translate(570 590) rotate(-12) scale(.85)">
+      <ellipse cy="-9" rx="31" ry="12"/>
+      <path d="M-31-9v35c0 16 62 16 62 0V-9M-29 0l13 34L0 3l16 31L29 0M-27-38l53 20M27-40l-45 23"/>
+      <circle cx="-29" cy="-39" r="3"/>
+      <circle cx="29" cy="-42" r="3"/>
+    </g>
+    <!-- Guitar -->
+    <g transform="translate(165 260) rotate(28) scale(.85)">
+      <path d="M-5-23C-25-35-35-12-25 0-45 17-31 43 0 43S45 17 25 0C35-12 25-35 5-23M-5-23v-35H5v35M-7-58v-17H7v17ZM-7-70h-6M7-65h6M-7-60h-6"/>
+      <circle cy="4" r="9"/>
+      <path d="M-11 27h22M-2-58v85M2-58v85"/>
+    </g>
+  </g>
+</svg>
