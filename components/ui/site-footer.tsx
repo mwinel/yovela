@@ -3,6 +3,7 @@ import Link from "next/link";
 import { cacheLife } from "next/cache";
 import ActionLink from "./action-link";
 import { navigationLinks, schoolUrl } from "../../lib/navigation";
+import { schoolContact } from "../../lib/contact";
 
 type SocialLink = {
   platform: "Facebook" | "X" | "Instagram" | "LinkedIn";
@@ -53,15 +54,13 @@ function SocialIcon({ platform }: Pick<SocialLink, "platform">) {
     </svg>
   );
 }
-const directions =
-  "https://www.google.com/maps/search/?api=1&query=Yovela+International+Christian+School+Kampala";
 const links = [
   ...navigationLinks.map(([label, path]) => ({
     label,
     href: path,
   })),
   { label: "News", href: `${schoolUrl}/schoollife/conventions` },
-  { label: "Map & Directions", href: directions },
+  { label: "Map & Directions", href: schoolContact.mapUrl },
 ];
 
 function DoubleChevron({ className }: { className?: string }) {
@@ -106,15 +105,15 @@ export default async function SiteFooter({
             Yovela International Christian School
           </h2>
           <address className="mt-5 space-y-4 text-lg leading-relaxed not-italic">
-            <p>Kampala, Uganda</p>
+            <p>{schoolContact.location}</p>
             <a
               className="inline-block underline-offset-4 hover:underline"
-              href="mailto:support@yovela.ac.ug"
+              href={`mailto:${schoolContact.email}`}
             >
-              support@yovela.ac.ug
+              {schoolContact.email}
             </a>
           </address>
-          <ActionLink href={directions} className="mt-8">
+          <ActionLink href={schoolContact.mapUrl} className="mt-8">
             Visit Yovela
           </ActionLink>
         </div>
@@ -182,7 +181,7 @@ export default async function SiteFooter({
             We’d love to welcome your family to our community.
           </p>
           <a
-            href="mailto:support@yovela.ac.ug"
+            href={`mailto:${schoolContact.email}`}
             className="mt-5 inline-flex items-center gap-3 font-semibold underline-offset-4 hover:underline"
           >
             <span className="flex size-12 items-center justify-center rounded-full bg-[#38a48e]/15 text-[#267764]">
