@@ -55,10 +55,12 @@ function SocialIcon({ platform }: Pick<SocialLink, "platform">) {
   );
 }
 const links = [
-  ...navigationLinks.map(([label, path]) => ({
-    label,
-    href: path,
-  })),
+  ...navigationLinks.flatMap(([label, path]) => [
+    { label, href: path },
+    ...(path === "/about-us"
+      ? [{ label: "Statement of Faith", href: "/statement-of-faith" }]
+      : []),
+  ]),
   { label: "News", href: `${schoolUrl}/schoollife/conventions` },
   { label: "Map & Directions", href: schoolContact.mapUrl },
 ];
