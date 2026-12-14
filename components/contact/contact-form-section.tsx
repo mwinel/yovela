@@ -52,12 +52,26 @@ export default function ContactFormSection() {
         </div>
         <div className="sm:col-span-2">
           <label htmlFor="contact-topic" className="font-semibold">What is your enquiry about?</label>
-          <select id="contact-topic" name="topic" defaultValue="General enquiry" className={fieldClassName}>
-            <option>General enquiry</option>
-            <option>Admissions</option>
-            <option>School visit</option>
-            <option>Learning & school life</option>
-          </select>
+          <div className="relative">
+            <select id="contact-topic" name="topic" defaultValue="General enquiry" className={`${fieldClassName} appearance-none pr-12`}>
+              <option>General enquiry</option>
+              <option>Admissions</option>
+              <option>School visit</option>
+              <option>Learning & school life</option>
+            </select>
+            <svg
+              viewBox="0 0 24 24"
+              className="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2 text-[#231f20]"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </div>
         </div>
         <div className="sm:col-span-2">
           <label htmlFor="contact-message" className="font-semibold">Message (required)</label>

@@ -107,15 +107,37 @@ export default async function SiteFooter({
             Yovela International Christian School
           </h2>
           <address className="mt-5 space-y-4 text-lg leading-relaxed not-italic">
-            <p>{schoolContact.location}</p>
-            <a
-              className="inline-block underline-offset-4 hover:underline"
-              href={`mailto:${schoolContact.email}`}
-            >
-              {schoolContact.email}
-            </a>
+            <p>{schoolContact.streetAddress}</p>
+            <p>{schoolContact.postalAddress}</p>
+            <p>
+              Tel:{" "}
+              {schoolContact.phoneNumbers.map(({ label, href }, index) => (
+                <span key={href} className="inline-block">
+                  {index > 0 && <span className="mx-2">/</span>}
+                  <a href={href} className="underline-offset-4 hover:underline">
+                    {label}
+                  </a>
+                </span>
+              ))}
+            </p>
+            <div className="flex flex-col items-start gap-2">
+              {schoolContact.officeEmails.map((email) => (
+                <a
+                  key={email}
+                  className="break-all text-[#0a66c2]! underline-offset-4 hover:underline"
+                  href={`mailto:${email}`}
+                >
+                  {email}
+                </a>
+              ))}
+            </div>
           </address>
-          <ActionLink href={schoolContact.mapUrl} className="mt-8">
+          <ActionLink
+            href={schoolContact.mapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8"
+          >
             Visit Yovela
           </ActionLink>
         </div>
@@ -136,6 +158,8 @@ export default async function SiteFooter({
                   <a
                     className="underline-offset-4 hover:underline"
                     href={href}
+                    target={href === schoolContact.mapUrl ? "_blank" : undefined}
+                    rel={href === schoolContact.mapUrl ? "noopener noreferrer" : undefined}
                   >
                     {label}
                   </a>

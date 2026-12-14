@@ -8,14 +8,33 @@ export default function ContactDetailsSection() {
       <div>
         <SectionTitle>Get in touch</SectionTitle>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#52605b]">
-          Email us with your questions about admissions, learning, or our
+          Call or email us with your questions about admissions, learning, or our
           school community.
         </p>
         <address className="mt-8 not-italic">
-          <p className="text-sm font-semibold tracking-wider text-[#52605b] uppercase">Email</p>
-          <a href={`mailto:${schoolContact.email}`} className="mt-3 inline-block break-all text-xl font-semibold text-[#267764] underline decoration-[#267764]/30 underline-offset-4 hover:decoration-current sm:text-2xl">
-            {schoolContact.email}
-          </a>
+          <p className="text-lg leading-relaxed">
+            Tel:{" "}
+            {schoolContact.phoneNumbers.map(({ label, href }, index) => (
+              <span key={href} className="inline-block">
+                {index > 0 && <span className="mx-2">/</span>}
+                <a href={href} className="font-bold underline-offset-4 hover:underline">
+                  {label}
+                </a>
+              </span>
+            ))}
+          </p>
+          <p className="mt-6 text-sm font-semibold tracking-wider text-[#52605b] uppercase">Email</p>
+          <div className="mt-3 flex flex-col items-start gap-3">
+            {[schoolContact.email, ...schoolContact.officeEmails].map((email) => (
+              <a
+                key={email}
+                href={`mailto:${email}`}
+                className="break-all text-xl font-semibold text-[#0a66c2]! underline underline-offset-4 hover:text-[#084e94]! sm:text-2xl"
+              >
+                {email}
+              </a>
+            ))}
+          </div>
         </address>
         <p className="mt-5 max-w-xl text-base leading-relaxed text-[#52605b]">
           For an admissions enquiry, please include your child’s intended
@@ -25,12 +44,31 @@ export default function ContactDetailsSection() {
       <div>
         <SectionTitle>Come and meet us</SectionTitle>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#52605b]">
-          Get to know Yovela in person. Email us to discuss a visit and confirm
-          directions before you travel.
+          Come and experience life at Yovela. Explore our school, meet our
+          teachers, and discover a welcoming community for your child.
         </p>
-        <address className="mt-8 text-xl font-semibold not-italic">{schoolContact.location}</address>
-        <a href={schoolContact.mapUrl} className="mt-3 inline-block text-lg font-medium text-[#267764] underline underline-offset-4 hover:text-[#231f20]">
-          Search for Yovela on Google Maps <span aria-hidden="true">↗</span>
+        <address className="mt-6 max-w-xl text-lg leading-relaxed text-[#52605b] not-italic">
+          {schoolContact.streetAddress}
+        </address>
+        <a
+          href={schoolContact.mapUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-flex items-center gap-2 text-lg font-medium text-[#0a66c2]! underline underline-offset-4 hover:text-[#084e94]!"
+        >
+          Search for Yovela on Google Maps
+          <svg
+            viewBox="0 0 24 24"
+            className="size-4 shrink-0"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
         </a>
         <div className="mt-8">
           <ActionLink href={`mailto:${schoolContact.email}?subject=School%20visit%20enquiry`}>
