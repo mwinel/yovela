@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "News | Yovela International Christian School",
+  alternates: { canonical: "/news" },
   description:
     "Stay tuned for the latest news from Yovela International Christian School.",
 };

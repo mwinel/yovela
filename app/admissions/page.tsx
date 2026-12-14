@@ -7,6 +7,7 @@ import VisitSection from "../../components/admissions/visit-section";
 
 export const metadata: Metadata = {
   title: "Admissions | Yovela International Christian School",
+  alternates: { canonical: "/admissions" },
   description:
     "Explore admissions at Yovela International Christian School, from your first enquiry to application, assessment, and joining our community.",
 };
@@ -14,7 +15,9 @@ export const metadata: Metadata = {
 export default function AdmissionsPage() {
   return (
     <main className="pt-40 sm:pt-48 lg:pt-52">
-      <a className="skip-link" href="#admissions-content">Skip to content</a>
+      <a className="skip-link" href="#admissions-content">
+        Skip to content
+      </a>
       <WelcomeSection />
       <div className="relative h-[clamp(260px,40vw,600px)] w-full overflow-hidden">
         <Image

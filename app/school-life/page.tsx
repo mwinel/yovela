@@ -7,6 +7,7 @@ import TextSection from "../../components/ui/text-section";
 
 export const metadata: Metadata = {
   title: "School Life | Yovela International Christian School",
+  alternates: { canonical: "/school-life" },
   description:
     "Discover life beyond the classroom at Yovela: sports, arts, clubs, and a school community rooted in faith.",
 };
@@ -18,11 +19,15 @@ export default function SchoolLifePage() {
         Skip to content
       </a>
       <IntroSection />
-      <TextSection title="Life beyond the classroom" titleId="beyond-classroom-title">
+      <TextSection
+        title="Life beyond the classroom"
+        titleId="beyond-classroom-title"
+      >
         <p>
-          School is a place to build friendships, explore interests, and discover
-          new strengths. At Yovela, sports, arts, and clubs complement classroom
-          learning, giving children opportunities to develop their talents.
+          School is a place to build friendships, explore interests, and
+          discover new strengths. At Yovela, sports, arts, and clubs complement
+          classroom learning, giving children opportunities to develop their
+          talents.
         </p>
         <p>
           Our Christian foundation guides how we grow together, with care for

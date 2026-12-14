@@ -7,6 +7,7 @@ import ActivitiesSection from "../../components/learning/activities-section";
 
 export const metadata: Metadata = {
   title: "Learning | Yovela International Christian School",
+  alternates: { canonical: "/learning" },
   description:
     "Explore learning at Yovela, from Early Years to Primary and Secondary School, with a personalised, Christ-centred approach.",
 };
@@ -14,7 +15,9 @@ export const metadata: Metadata = {
 export default function LearningPage() {
   return (
     <main className="pt-40 sm:pt-48 lg:pt-52">
-      <a className="skip-link" href="#learning-content">Skip to content</a>
+      <a className="skip-link" href="#learning-content">
+        Skip to content
+      </a>
       <IntroSection />
       <TextSection title="How we learn" titleId="learning-approach-title">
         <p>

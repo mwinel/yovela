@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import HomeHero from "../components/home/hero";
 import LearningSection from "../components/home/learning-section";
 import NewsSection from "../components/home/news-section";
@@ -6,6 +7,15 @@ import DifferenceSection from "../components/home/difference-section";
 import UtilityRail from "../components/ui/utility-rail";
 import { homeCampusPhotos } from "../lib/home-campus";
 import { homeNewsItems } from "../lib/home-news";
+
+export const metadata: Metadata = {
+  title: "Yovela International Christian School | Kampala, Uganda",
+  description:
+    "Rooted in faith. Ready for life. Explore Yovela International Christian School, a Christ-centred learning community in Kampala, Uganda.",
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function Home() {
   return (

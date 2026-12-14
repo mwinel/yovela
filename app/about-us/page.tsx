@@ -11,6 +11,7 @@ import GovernorsSection from "../../components/about/governors-section";
 
 export const metadata: Metadata = {
   title: "About Us | Yovela International Christian School",
+  alternates: { canonical: "/about-us" },
   description:
     "Get to know Yovela International Christian School: our Christian foundation, our purpose, and the values that guide our community.",
 };
@@ -25,10 +26,10 @@ export default function AboutPage() {
       <TextSection title="Who we are" titleId="who-we-are-title">
         <p>
           Yovela International Christian School brings faith and learning
-          together. We believe education should nurture the whole child:
-          their mind, their character, and their relationship with God and
-          others. Together with families, we seek to help each child feel
-          known, supported, and ready for life.
+          together. We believe education should nurture the whole child: their
+          mind, their character, and their relationship with God and others.
+          Together with families, we seek to help each child feel known,
+          supported, and ready for life.
         </p>
       </TextSection>
       {/* Draft mission, vision, and values for school review. */}
@@ -45,7 +46,9 @@ export default function AboutPage() {
               The heart of Yovela
             </p>
             <SectionTitle id="faith-invitation-title" className="text-white!">
-              A faith that shapes<br />every day.
+              A faith that shapes
+              <br />
+              every day.
             </SectionTitle>
             <div className="mt-7 h-1 w-14 bg-[#f9a72b]" aria-hidden="true" />
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#e1eee8]">

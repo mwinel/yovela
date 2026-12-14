@@ -7,6 +7,7 @@ import salvation from "../../public/faith/salvation.png";
 
 export const metadata: Metadata = {
   title: "Statement of Faith | Yovela International Christian School",
+  alternates: { canonical: "/statement-of-faith" },
   description:
     "The Christian beliefs that guide life and learning at Yovela: our connection to Christ, the Trinity, and salvation through Jesus Christ.",
 };
@@ -77,7 +78,9 @@ export default function StatementOfFaithPage() {
           aria-labelledby={`${id}-title`}
           className={`grid items-center gap-10 border-t border-[#231f20]/10 px-6 py-16 sm:gap-12 sm:px-12 sm:py-20 lg:grid-cols-2 lg:gap-16 lg:px-20 ${background}`}
         >
-          <div className={`relative mx-auto aspect-square w-full max-w-[28rem] overflow-hidden border-[8px] border-white bg-[#eef4f1] shadow-[0_18px_45px_rgb(0_0_0_/_12%)] sm:border-[12px] lg:border-[14px] ${index === 1 ? "lg:order-2" : ""}`}>
+          <div
+            className={`relative mx-auto aspect-square w-full max-w-[28rem] overflow-hidden border-[8px] border-white bg-[#eef4f1] shadow-[0_18px_45px_rgb(0_0_0_/_12%)] sm:border-[12px] lg:border-[14px] ${index === 1 ? "lg:order-2" : ""}`}
+          >
             <Image
               src={image}
               alt={alt}
@@ -116,14 +119,16 @@ export default function StatementOfFaithPage() {
             <p>
               We acknowledge the reality of the sinful nature and its separation
               from God. However, we also believe in the transformative power of
-              salvation through Jesus Christ. At Yovela, we aim to guide students in
-              understanding this fundamental truth, fostering an environment where
-              they can experience and embrace God&apos;s grace and redemptive love.
+              salvation through Jesus Christ. At Yovela, we aim to guide
+              students in understanding this fundamental truth, fostering an
+              environment where they can experience and embrace God&apos;s grace
+              and redemptive love.
             </p>
             <p>
-              Our educational approach integrates this belief into our curriculum,
-              encouraging students to live lives that reflect their understanding
-              of salvation and embody the values of Christian faith.
+              Our educational approach integrates this belief into our
+              curriculum, encouraging students to live lives that reflect their
+              understanding of salvation and embody the values of Christian
+              faith.
             </p>
           </div>
         </div>
