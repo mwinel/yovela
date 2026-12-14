@@ -91,8 +91,13 @@ export default function SiteHeader() {
       </Link>
       <nav className="desktop-nav" aria-label="Main navigation">
         {navigationLinks.map(([label, path]) => (
-          <Link key={path} href={path} className="font-medium">
-            {label}
+          <Link
+            key={path}
+            href={path}
+            className="font-medium"
+            aria-current={pathname === path ? "page" : undefined}
+          >
+            <span className="nav-label">{label}</span>
           </Link>
         ))}
       </nav>
@@ -113,8 +118,13 @@ export default function SiteHeader() {
         hidden={!menuOpen}
       >
         {navigationLinks.map(([label, path]) => (
-          <Link key={path} href={path} onClick={() => setMenuOpen(false)}>
-            {label}
+          <Link
+            key={path}
+            href={path}
+            aria-current={pathname === path ? "page" : undefined}
+            onClick={() => setMenuOpen(false)}
+          >
+            <span className="nav-label">{label}</span>
             <Arrow />
           </Link>
         ))}

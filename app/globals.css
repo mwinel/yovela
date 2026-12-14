@@ -54,7 +54,35 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .brand-name > span { font-size: 15px; font-weight: 400; letter-spacing: -.2px; margin-top: 5px; }
 .desktop-nav { display: flex; align-items: center; gap: 36px; font-size: 17px; }
 .desktop-nav a { padding-block: 12px; transition: color .2s; }
-.desktop-nav a:hover { color: var(--gold); }
+.site-header .nav-label {
+  position: relative;
+  display: inline-block;
+}
+.site-header .nav-label::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+  height: 2px;
+  background: var(--gold);
+  opacity: 0;
+  transition: opacity .2s;
+}
+.desktop-nav a:hover,
+.desktop-nav a:focus-visible,
+.desktop-nav a[aria-current="page"],
+.mobile-nav a:hover,
+.mobile-nav a:focus-visible,
+.mobile-nav a[aria-current="page"] {
+  color: var(--gold);
+}
+.desktop-nav a:hover .nav-label::after,
+.desktop-nav a:focus-visible .nav-label::after,
+.desktop-nav a[aria-current="page"] .nav-label::after,
+.mobile-nav a:hover .nav-label::after,
+.mobile-nav a:focus-visible .nav-label::after,
+.mobile-nav a[aria-current="page"] .nav-label::after { opacity: 1; }
 .arrow { height: 26px; width: 26px; flex-shrink: 0; }
 .apply-button { display: inline-flex; gap: 20px; align-items: center; background: var(--gold); color: var(--ink); border-radius: 7px; padding: 18px 24px; font-size: 17px; white-space: nowrap; transition: background .2s, transform .2s; }
 .apply-button:hover { background: #fff; transform: translateY(-2px); }
