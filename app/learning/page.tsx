@@ -3,6 +3,7 @@ import IntroSection from "../../components/learning/intro-section";
 import ProgrammesSection from "../../components/learning/programmes-section";
 import AdmissionsSection from "../../components/learning/admissions-section";
 import TextSection from "../../components/ui/text-section";
+import ActivitiesSection from "../../components/learning/activities-section";
 
 export const metadata: Metadata = {
   title: "Learning | Yovela International Christian School",
@@ -28,6 +29,7 @@ export default function LearningPage() {
         </p>
       </TextSection>
       <ProgrammesSection />
+      <ActivitiesSection />
       <AdmissionsSection />
     </main>
   );
