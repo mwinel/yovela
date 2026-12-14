@@ -215,7 +215,12 @@ export default async function SiteFooter({
         </span>
       </a>
 
-      <p className="mt-16 text-sm leading-relaxed text-[#52605b] lg:mt-24">
+      <nav aria-label="Website policies" className="mt-16 flex flex-wrap gap-x-6 gap-y-3 text-sm text-[#52605b] lg:mt-24">
+        <Link href="/privacy-policy" className="underline-offset-4 hover:underline">Privacy Policy</Link>
+        <Link href="/terms" className="underline-offset-4 hover:underline">Terms of Use</Link>
+        <Link href="/cookie-policy" className="underline-offset-4 hover:underline">Cookie Policy</Link>
+      </nav>
+      <p className="mt-6 text-sm leading-relaxed text-[#52605b]">
         © {await getCurrentYear()} Yovela International Christian School. All
         rights reserved.
       </p>
