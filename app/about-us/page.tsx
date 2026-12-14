@@ -7,6 +7,7 @@ import ValuesSection from "../../components/about/values-section";
 import VisitSection from "../../components/about/visit-section";
 import ActionLink from "../../components/ui/action-link";
 import SectionTitle from "../../components/ui/section-title";
+import GovernorsSection from "../../components/about/governors-section";
 
 export const metadata: Metadata = {
   title: "About Us | Yovela International Christian School",
@@ -67,6 +68,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <GovernorsSection />
     </main>
   );
 }
