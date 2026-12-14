@@ -4,7 +4,6 @@ import NewsSection from "../components/home/news-section";
 import CampusSection from "../components/home/campus-section";
 import DifferenceSection from "../components/home/difference-section";
 import UtilityRail from "../components/ui/utility-rail";
-import { schoolUrl } from "../lib/navigation";
 import { homeCampusPhotos } from "../lib/home-campus";
 import { homeNewsItems } from "../lib/home-news";
 
@@ -15,13 +14,13 @@ export default function Home() {
         links={[
           {
             label: "News",
-            href: `${schoolUrl}/schoollife/conventions`,
+            href: "/news",
             tone: "news",
           },
-          { label: "Parent", href: `${schoolUrl}/contactus`, tone: "parent" },
+          { label: "Parent", href: "/admissions", tone: "parent" },
           {
             label: "Apply",
-            href: `${schoolUrl}/admissions/process`,
+            href: "/admissions",
             tone: "apply",
           },
         ]}

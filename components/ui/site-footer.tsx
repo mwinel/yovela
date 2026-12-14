@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { cacheLife } from "next/cache";
 import ActionLink from "./action-link";
-import { navigationLinks, schoolUrl } from "../../lib/navigation";
+import { navigationLinks } from "../../lib/navigation";
 import { schoolContact } from "../../lib/contact";
 
 type SocialLink = {
@@ -61,7 +61,7 @@ const links = [
       ? [{ label: "Statement of Faith", href: "/statement-of-faith" }]
       : []),
   ]),
-  { label: "News", href: `${schoolUrl}/schoollife/conventions` },
+  { label: "News", href: "/news" },
   { label: "Map & Directions", href: schoolContact.mapUrl },
 ];
 

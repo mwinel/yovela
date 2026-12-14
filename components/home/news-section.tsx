@@ -6,7 +6,6 @@ import CarouselControls from "../ui/carousel-controls";
 import { motion, useReducedMotion } from "motion/react";
 import SectionTitle from "../ui/section-title";
 import { useRef, useState } from "react";
-import { schoolUrl } from "../../lib/navigation";
 
 type NewsItem = {
   title: string;
@@ -229,7 +228,7 @@ export default function NewsSection({ items }: NewsSectionProps) {
                   <ActionLink
                     href={
                       feature === "news"
-                        ? `${schoolUrl}/schoollife/conventions`
+                        ? "/news"
                         : "#footer-connect"
                     }
                   >
