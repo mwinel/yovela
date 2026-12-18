@@ -5,6 +5,7 @@ import NewsSection from "../components/home/news-section";
 import CampusSection from "../components/home/campus-section";
 import DifferenceSection from "../components/home/difference-section";
 import WhyChooseUsSection from "../components/home/why-choose-us-section";
+import PrincipalsMessageSection from "../components/home/principals-message-section";
 import UtilityRail from "../components/ui/utility-rail";
 import { homeCampusPhotos } from "../lib/home-campus";
 import { homeNewsItems } from "../lib/home-news";
@@ -53,6 +54,7 @@ export default function Home() {
       />
       <LearningSection />
       <WhyChooseUsSection />
+      <PrincipalsMessageSection />
       <DifferenceSection />
       <CampusSection photos={homeCampusPhotos} />
       <NewsSection items={homeNewsItems} />
