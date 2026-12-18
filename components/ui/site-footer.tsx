@@ -61,6 +61,7 @@ const links = [
       ? [{ label: "Statement of Faith", href: "/statement-of-faith" }]
       : []),
   ]),
+  { label: "FAQs", href: "/frequently-asked-questions" },
   { label: "News", href: "/news" },
   { label: "Map & Directions", href: schoolContact.mapUrl },
 ];

@@ -4,6 +4,7 @@ import WelcomeSection from "../../components/admissions/welcome-section";
 import ProcessSection from "../../components/admissions/process-section";
 import RequiredDocumentsSection from "../../components/admissions/next-steps-section";
 import VisitSection from "../../components/admissions/visit-section";
+import FaqSection from "../../components/admissions/faq-section";
 
 export const metadata: Metadata = {
   title: "Admissions | Yovela International Christian School",
@@ -30,6 +31,7 @@ export default function AdmissionsPage() {
       </div>
       <ProcessSection />
       <RequiredDocumentsSection />
+      <FaqSection />
       <VisitSection />
     </main>
   );

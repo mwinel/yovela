@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     { url: `${baseUrl}/admissions`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${baseUrl}/frequently-asked-questions`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/contact-us`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/news`, changeFrequency: "weekly", priority: 0.6 },
     {
