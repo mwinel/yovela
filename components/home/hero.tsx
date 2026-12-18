@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion, useReducedMotion } from "motion/react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
@@ -83,7 +84,7 @@ export default function HomeHero({
 
       <motion.div
         id={contentId}
-        className="hero-content min-[901px]:px-8! min-[901px]:bg-[#f9a72b] min-[901px]:text-[#231f20]"
+        className="hero-content text-black min-[901px]:bg-[#f9a72b]"
         initial={reducedMotion ? false : { opacity: 0, x: 48, y: 18 }}
         animate={{ opacity: 1, x: 0, y: 0 }}
         transition={{
@@ -92,9 +93,23 @@ export default function HomeHero({
           ease: "easeOut",
         }}
       >
-        <h1 className="font-extrabold! tracking-tight! min-[901px]:text-[clamp(48px,5.4vw,96px)]!">
+        <p className="mb-3 text-base font-bold tracking-wide text-[#14594d]">
+          ACE curriculum · Kampala, Uganda
+        </p>
+        <h1 className="font-extrabold! tracking-tight!">
           {heading}
         </h1>
+        <p className="mt-4 text-base leading-relaxed">
+          Grow in knowledge, character, and faith through our Accelerated
+          Christian Education (ACE) curriculum, with personalised learning rooted
+          in biblical values.
+        </p>
+        <Link
+          href="/learning"
+          className="mt-3 inline-flex min-h-11 items-center gap-3 text-sm font-bold underline underline-offset-4 hover:decoration-2 focus-visible:outline-[#231f20]"
+        >
+          Explore our curriculum <span aria-hidden="true">→</span>
+        </Link>
       </motion.div>
     </section>
   );

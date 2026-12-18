@@ -9,9 +9,9 @@ import { homeCampusPhotos } from "../lib/home-campus";
 import { homeNewsItems } from "../lib/home-news";
 
 export const metadata: Metadata = {
-  title: "Yovela International Christian School | Kampala, Uganda",
+  title: "ACE Curriculum School in Kampala | Yovela",
   description:
-    "Rooted in faith. Ready for life. Explore Yovela International Christian School, a Christ-centred learning community in Kampala, Uganda.",
+    "Discover Yovela International Christian School in Kampala, Uganda, offering the ACE curriculum with personalised learning and a biblical foundation.",
   alternates: {
     canonical: "/",
   },
@@ -45,9 +45,9 @@ export default function Home() {
           label="Welcome to Yovela"
           heading={
             <>
-              Rooted in faith
+              Rooted in faith,
               <br />
-              Ready for life<span className="text-black!">.</span>
+              Ready for life.
             </>
           }
         />

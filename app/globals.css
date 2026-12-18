@@ -89,18 +89,19 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .hero-content { grid-area: content; position: relative; min-width: 0; }
 h1 { font-size: clamp(46px, 4.5vw, 84px); line-height: 1.04; font-weight: 700; font-style: italic; letter-spacing: 0; margin: 0; }
 h1 span { color: var(--gold); }
+.hero-content h1 { font-size: clamp(32px, 4vw, 64px); font-style: normal; }
 @media (min-width: 901px) {
   .hero-content {
     align-self: end;
     margin-bottom: clamp(48px, 8svh, 90px);
-    padding: 24px;
+    padding: 20px 24px;
     z-index: 1;
     justify-self: end;
-    width: max-content;
+    width: min-content;
+    min-width: clamp(420px, 38vw, 600px);
     margin-left: 0;
   }
   .hero-content h1 {
-    font-size: clamp(52px, 5.8vw, 104px);
     white-space: nowrap;
   }
 }
