@@ -25,11 +25,15 @@ export default function AboutPage() {
       <IntroSection />
       <TextSection title="Who we are" titleId="who-we-are-title">
         <p>
-          Yovela International Christian School brings faith and learning
-          together. We believe education should nurture the whole child: their
-          mind, their character, and their relationship with God and others.
-          Together with families, we seek to help each child feel known,
-          supported, and ready for life.
+          Yovela is a Christian International School in Kampala, Uganda, raising the next
+          generation of leaders who will transform their world. Yovela is a
+          place where faith and learning come together.
+        </p>
+        <p>
+          We believe education should nurture the whole child: their mind, their
+          character, and their relationship with God and others. Together with
+          families, we seek to help each child feel known, supported, and ready
+          for life.
         </p>
       </TextSection>
       {/* Draft mission, vision, and values for school review. */}

@@ -8,17 +8,17 @@ export default function MissionVisionSection() {
           <SectionTitle>Our mission</SectionTitle>
           <div className="mt-5 h-1 w-10 bg-[#f9a72b]" aria-hidden="true" />
           <p className="mt-6 text-lg leading-relaxed text-[#52605b]">
-            To nurture children through Christ-centred learning, helping them
-            develop the knowledge, character, and confidence to serve others
-            and live with purpose.
+            To partner with Christian families to provide a conducive
+            environment for spiritually-based discipleship through excellence in
+            spiritual, academic, social, and physical development from a
+            biblical worldview.
           </p>
         </div>
         <div>
-          <SectionTitle>Our vision</SectionTitle>
+          <SectionTitle>Our motto</SectionTitle>
           <div className="mt-5 h-1 w-10 bg-[#f9a72b]" aria-hidden="true" />
           <p className="mt-6 text-lg leading-relaxed text-[#52605b]">
-            A generation rooted in faith, inspired to keep learning, and
-            equipped to make a positive difference in their communities.
+            Raising transformational leaders.
           </p>
         </div>
       </div>
