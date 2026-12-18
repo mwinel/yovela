@@ -3,22 +3,28 @@ import SectionTitle from "../ui/section-title";
 
 const governors = [
   {
-    id: "education",
-    name: "Dr. Oboyo Oludhe",
-    role: "Ministry of Education Collaboration & Registration",
-    image: "/about/governors/governor-1.png",
+    id: "chairperson",
+    name: "Mr Yikii Christopher Ondia",
+    role: "Chairperson",
+    image: "/about/governors/mr-ondia.jpg",
   },
   {
-    id: "finance",
-    name: "Dr. Oboyo Oludhe",
-    role: "Finance Management",
-    image: "/about/governors/governor-2.png",
+    id: "ace-guidance",
+    name: "Mrs Joyce Owor",
+    role: "Member / ACE Guidance & Coordination",
+    image: "/about/governors/mrs-joyce-owor.jpg",
   },
   {
-    id: "infrastructure",
-    name: "Dr. Oboyo Oludhe",
-    role: "Infrastructure development",
-    image: "/about/governors/governor-3.png",
+    id: "principal",
+    name: "Mrs Peace A Nyakuni",
+    role: "Member / Principal",
+    image: "/about/governors/mrs-peace-a-nyakuni.jpg",
+  },
+  {
+    id: "director",
+    name: "Mr Geoffrey Nyakuni",
+    role: "Member / Director",
+    image: "/about/governors/mr-geoffrey-nyakuni.jpg",
   },
 ];
 
@@ -33,7 +39,7 @@ export default function GovernorsSection() {
       </p>
       <SectionTitle id="governors-title">Board of Governors</SectionTitle>
       <div className="mt-7 h-1 w-14 bg-[#f9a72b]" aria-hidden="true" />
-      <ul className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
         {governors.map(({ id, name, role, image }) => (
           <li key={id}>
             <div className="relative aspect-[4/5] overflow-hidden border-[8px] border-white bg-[#eef4f1] shadow-[0_12px_30px_rgb(0_0_0_/_8%)]">
@@ -41,7 +47,7 @@ export default function GovernorsSection() {
                 src={image}
                 alt={name}
                 fill
-                sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) 50vw, 33vw"
+                sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) 50vw, 25vw"
                 className="object-cover object-top"
               />
             </div>
