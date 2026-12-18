@@ -5,6 +5,5 @@ export const navigationLinks = [
   ["Learning", "/learning"],
   ["School Life", "/school-life"],
   ["Admissions", "/admissions"],
-  ["Tuition", "/tuition"],
   ["Contact Us", "/contact-us"],
 ] as const;

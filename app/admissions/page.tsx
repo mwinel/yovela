@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import WelcomeSection from "../../components/admissions/welcome-section";
 import ProcessSection from "../../components/admissions/process-section";
-import NextStepsSection from "../../components/admissions/next-steps-section";
+import RequiredDocumentsSection from "../../components/admissions/next-steps-section";
 import VisitSection from "../../components/admissions/visit-section";
 
 export const metadata: Metadata = {
@@ -29,7 +29,7 @@ export default function AdmissionsPage() {
         />
       </div>
       <ProcessSection />
-      <NextStepsSection />
+      <RequiredDocumentsSection />
       <VisitSection />
     </main>
   );
