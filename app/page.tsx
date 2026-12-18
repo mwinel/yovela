@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <>
+    <main>
       <UtilityRail
         links={[
           {
@@ -36,28 +36,26 @@ export default function Home() {
           },
         ]}
       />
-      <main>
-        <a className="skip-link" href="#hero-content">
-          Skip to content
-        </a>
-        <HomeHero
-          videoSrc={process.env.SCHOOL_HERO_VIDEO_URL}
-          imageSrc="/hero/placeholder.jpg"
-          label="Welcome to Yovela"
-          heading={
-            <>
-              Rooted in faith,
-              <br />
-              Ready for life.
-            </>
-          }
-        />
-        <LearningSection />
-        <WhyChooseUsSection />
-      </main>
+      <a className="skip-link" href="#hero-content">
+        Skip to content
+      </a>
+      <HomeHero
+        videoSrc={process.env.SCHOOL_HERO_VIDEO_URL}
+        imageSrc="/hero/placeholder.jpg"
+        label="Welcome to Yovela"
+        heading={
+          <>
+            Rooted in faith,
+            <br />
+            Ready for life.
+          </>
+        }
+      />
+      <LearningSection />
+      <WhyChooseUsSection />
       <DifferenceSection />
       <CampusSection photos={homeCampusPhotos} />
       <NewsSection items={homeNewsItems} />
-    </>
+    </main>
   );
 }

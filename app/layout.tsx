@@ -77,7 +77,7 @@ const schoolStructuredData = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${outfit.variable} h-full antialiased`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${outfit.variable} h-full antialiased`}>
       <head>
         <script
           type="application/ld+json"
