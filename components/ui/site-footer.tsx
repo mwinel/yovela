@@ -6,7 +6,7 @@ import { navigationLinks } from "../../lib/navigation";
 import { schoolContact } from "../../lib/contact";
 
 type SocialLink = {
-  platform: "Facebook" | "X" | "Instagram" | "LinkedIn";
+  platform: "Facebook" | "X" | "Instagram" | "TikTok" | "LinkedIn";
   href?: string;
 };
 
@@ -15,15 +15,16 @@ type SiteFooterProps = {
 };
 
 const defaultSocialLinks: readonly SocialLink[] = [
-  { platform: "Facebook" },
-  { platform: "X" },
-  { platform: "Instagram" },
-  { platform: "LinkedIn" },
+  { platform: "Facebook", href: "https://www.facebook.com/share/19w85GdZak/?mibextid=wwXIfr" },
+  { platform: "X", href: "https://x.com/yics_ug" },
+  { platform: "Instagram", href: "https://www.instagram.com/yics_ac_ug/" },
+  { platform: "TikTok", href: "https://tiktok.com/@yics_ug" },
 ];
 const socialStyles = {
   Facebook: "bg-[#1877f2]/15 text-[#1877f2]",
   X: "bg-[#231f20]/10 text-[#231f20]",
   Instagram: "bg-[#833ab4]/15 text-[#833ab4]",
+  TikTok: "bg-[#231f20]/10 text-[#231f20]",
   LinkedIn: "bg-[#0a66c2]/15 text-[#0a66c2]",
 };
 
@@ -50,6 +51,9 @@ function SocialIcon({ platform }: Pick<SocialLink, "platform">) {
       )}
       {platform === "LinkedIn" && (
         <path d="M3 8h4v13H3Zm2-6a2.3 2.3 0 1 1 0 4.6A2.3 2.3 0 0 1 5 2Zm5 6h4v1.8c.6-1.2 2-2.1 3.8-2.1 4 0 4.2 2.6 4.2 6V21h-4v-6.5c0-1.6 0-3.5-2-3.5s-2 1.7-2 3.4V21h-4Z" />
+      )}
+      {platform === "TikTok" && (
+        <path d="M16.7 1h-3.6v14.4a3 3 0 1 1-2.6-3V8.8a6.6 6.6 0 1 0 6.2 6.6V8.1a8.8 8.8 0 0 0 5.1 1.6V6.1A5.1 5.1 0 0 1 16.7 1Z" />
       )}
     </svg>
   );
