@@ -5,7 +5,7 @@ export const schoolContact = {
     "Plot 1064, Block 184 Nsasa, Kira Municipality, Wakiso District - Uganda",
   postalAddress: "P.O. Box 117018, Kampala GPO",
   phoneNumbers: [
-    { label: "039 4513776", href: "tel:+256394513776" },
+    { label: "0394-513776", href: "tel:+256394513776" },
     { label: "0772-323709", href: "tel:+256772323709" },
   ],
   officeEmails: ["yovela.academy@gmail.com", "info@yovela.ac.ug"],
